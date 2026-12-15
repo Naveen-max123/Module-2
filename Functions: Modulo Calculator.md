@@ -11,9 +11,18 @@ To write a Python program that defines a function which accepts two values and r
 5. Call the `result` function with the user-provided values.
 
 ## 🧾 Program
+```
+def result(a, b):
+    modulo_value = a % b
+    return modulo_value
 
-Add code Here
+a=int(input())
+b=int(input())
+print("modulo is", result(a, b))
+```
 
 ## Output
+<img width="848" height="398" alt="image" src="https://github.com/user-attachments/assets/c7c3e368-17a1-4627-8f9d-b2a404203d81" />
 
 ## Result
+Thus, the program to implement a Modulo Calculator using Functions in Python was executed successfully.
